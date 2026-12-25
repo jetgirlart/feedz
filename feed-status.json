@@ -257,7 +257,7 @@
     "max_age_days": 3,
     "top_max": 1,
     "favorite": true,
-    "error": "Reddit fetch failed: 404 Client Error: Not Found for url: https://www.reddit.com/r/xbiking+headphones+meshtastic+pwnagotchi+mtg+coffee+zines/.rss?limit=100"
+    "error": "Reddit fetch failed: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/xbiking+headphones+meshtastic+pwnagotchi+mtg+coffee+zines/.rss?limit=100"
   },
   {
     "name": "r/headphones",
@@ -270,7 +270,7 @@
     "max_age_days": 3,
     "top_max": 1,
     "favorite": true,
-    "error": "Reddit fetch failed: 404 Client Error: Not Found for url: https://www.reddit.com/r/xbiking+headphones+meshtastic+pwnagotchi+mtg+coffee+zines/.rss?limit=100"
+    "error": "Reddit fetch failed: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/xbiking+headphones+meshtastic+pwnagotchi+mtg+coffee+zines/.rss?limit=100"
   },
   {
     "name": "r/meshtastic",
@@ -283,7 +283,7 @@
     "max_age_days": 3,
     "top_max": 1,
     "favorite": true,
-    "error": "Reddit fetch failed: 404 Client Error: Not Found for url: https://www.reddit.com/r/xbiking+headphones+meshtastic+pwnagotchi+mtg+coffee+zines/.rss?limit=100"
+    "error": "Reddit fetch failed: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/xbiking+headphones+meshtastic+pwnagotchi+mtg+coffee+zines/.rss?limit=100"
   },
   {
     "name": "r/pwnagotchi",
@@ -296,7 +296,7 @@
     "max_age_days": 9,
     "top_max": 1,
     "favorite": true,
-    "error": "Reddit fetch failed: 404 Client Error: Not Found for url: https://www.reddit.com/r/xbiking+headphones+meshtastic+pwnagotchi+mtg+coffee+zines/.rss?limit=100"
+    "error": "Reddit fetch failed: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/xbiking+headphones+meshtastic+pwnagotchi+mtg+coffee+zines/.rss?limit=100"
   },
   {
     "name": "r/mtg",
@@ -309,7 +309,7 @@
     "max_age_days": 3,
     "top_max": 1,
     "favorite": true,
-    "error": "Reddit fetch failed: 404 Client Error: Not Found for url: https://www.reddit.com/r/xbiking+headphones+meshtastic+pwnagotchi+mtg+coffee+zines/.rss?limit=100"
+    "error": "Reddit fetch failed: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/xbiking+headphones+meshtastic+pwnagotchi+mtg+coffee+zines/.rss?limit=100"
   },
   {
     "name": "r/coffee",
@@ -322,7 +322,7 @@
     "max_age_days": 3,
     "top_max": 1,
     "favorite": true,
-    "error": "Reddit fetch failed: 404 Client Error: Not Found for url: https://www.reddit.com/r/xbiking+headphones+meshtastic+pwnagotchi+mtg+coffee+zines/.rss?limit=100"
+    "error": "Reddit fetch failed: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/xbiking+headphones+meshtastic+pwnagotchi+mtg+coffee+zines/.rss?limit=100"
   },
   {
     "name": "r/zines",
@@ -335,7 +335,7 @@
     "max_age_days": 3,
     "top_max": 1,
     "favorite": true,
-    "error": "Reddit fetch failed: 404 Client Error: Not Found for url: https://www.reddit.com/r/xbiking+headphones+meshtastic+pwnagotchi+mtg+coffee+zines/.rss?limit=100"
+    "error": "Reddit fetch failed: 429 Client Error: Too Many Requests for url: https://www.reddit.com/r/xbiking+headphones+meshtastic+pwnagotchi+mtg+coffee+zines/.rss?limit=100"
   },
   {
     "name": "Probably Riding",
